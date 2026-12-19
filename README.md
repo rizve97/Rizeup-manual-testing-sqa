@@ -72,6 +72,4 @@ All bug reports are formatted in QA documentation style and included in [`RizeUP
 
 ## 👨‍💻 Author
 **Rizve Ahmed**  
-Junior Software Quality Assurance Engineer  
-📅 2025  
-🔗 *Project Portfolio Entry – Manual QA Series*
+
